@@ -1,6 +1,6 @@
 name: css
 description: A new Flutter package project.
-version: 1.0.0
+version: 1.1.0
 homepage: https://github.com/Knightro63/css
 publish_to: none
 
@@ -12,6 +12,7 @@ dependencies:
   flutter:
     sdk: flutter
   google_fonts: ^6.2.1
+  material_ui: ^1.14.0
 
 dev_dependencies:
   flutter_test:

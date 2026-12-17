@@ -1,5 +1,5 @@
 library css;
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 double widthInifity = double.infinity;
 
